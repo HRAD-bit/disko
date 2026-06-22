@@ -1,0 +1,15 @@
+[package]
+name = "disko"
+version = "0.1.0"
+edition = "2021"
+description = "Gestor de espacio en disco en la terminal (TUI) by HRAD-Dev"
+
+[dependencies]
+ratatui = "0.29"
+sysinfo = "0.33"
+jwalk = "0.8"
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = true
